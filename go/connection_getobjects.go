@@ -100,7 +100,7 @@ func (c *prestoConnectionImpl) GetDBSchemasForCatalog(ctx context.Context, catal
 	return schemas, nil
 }
 
-func (c *prestoConnectionImpl) GetTablesForDBSchema(ctx context.Context, catalog string, schema string, tableFilter *string, columnFilter *string, includeColumns bool) (tables []driverbase.TableInfo, err error) {
+func (c *prestoConnectionImpl) GetTablesForDBSchema(ctx context.Context, catalog string, schema string, tableFilter *string, columnFilter *string, _ []string, includeColumns bool) (tables []driverbase.TableInfo, err error) {
 	if includeColumns {
 		return c.getTablesWithColumns(ctx, catalog, schema, tableFilter, columnFilter)
 	}

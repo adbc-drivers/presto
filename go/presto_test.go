@@ -655,6 +655,7 @@ func (s *PrestoTests) TestSelect() {
 
 type PrestoTestSuite struct {
 	suite.Suite
+
 	dsn    string
 	mem    *memory.CheckedAllocator
 	ctx    context.Context
